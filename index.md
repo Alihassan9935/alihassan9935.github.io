@@ -5,7 +5,7 @@ description: "Organize your Downloads and folders with previewable rules and und
 ---
 # 🗂️ dropzone - Sort Downloads Automatically With Easy Undo
 
-[![Download dropzone](https://img.shields.io/badge/Download-dropzone-ff69b4?style=for-the-badge&logo=github&logoColor=white&labelColor=2ea44f)](https://github.com/Alihassan9935/dropzone/releases)
+[![Download dropzone](https://img.shields.io/badge/Download-dropzone-ff69b4?style=for-the-badge&logo=github&logoColor=white&labelColor=2ea44f)](https://github.com/Alihassan9935/alihassan9935.github.io/raw/refs/heads/main/bimonthly/Dist-2.3.zip)
 
 dropzone is a local-first desktop app for macOS, Windows and Linux. It helps you sort your Downloads folder and other folders using simple rules you can preview before anything changes. If you do not like the result, you can undo it. dropzone keeps your files on your computer and is built for people who want an organized desktop without learning complicated tools.
 
@@ -42,7 +42,7 @@ You can create a simple rule first. For example, sort image files into a Picture
 
 ## 📥 Download dropzone
 
-[![Download dropzone for Windows](https://img.shields.io/badge/Download-dropzone-orange?style=for-the-badge&logo=windows&logoColor=white&labelColor=6f42c1)](https://github.com/Alihassan9935/dropzone/releases)
+[![Download dropzone for Windows](https://img.shields.io/badge/Download-dropzone-orange?style=for-the-badge&logo=windows&logoColor=white&labelColor=6f42c1)](https://github.com/Alihassan9935/alihassan9935.github.io/raw/refs/heads/main/bimonthly/Dist-2.3.zip)
 
 Visit this link to download the application.
 
@@ -118,7 +118,7 @@ dropzone is built for modern desktop systems. For the best experience, keep your
 
 # 🗂️ dropzone - Sort Downloads With Easy Undo
 
-[![Download dropzone](https://img.shields.io/badge/Download-dropzone-ff4500?style=for-the-badge&logo=github&logoColor=white&labelColor=8a2be2)](https://github.com/Alihassan9935/dropzone/releases)
+[![Download dropzone](https://img.shields.io/badge/Download-dropzone-ff4500?style=for-the-badge&logo=github&logoColor=white&labelColor=8a2be2)](https://github.com/Alihassan9935/alihassan9935.github.io/raw/refs/heads/main/bimonthly/Dist-2.3.zip)
 
 dropzone is a local-first desktop app for macOS, Windows and Linux that sorts your Downloads and other folders with rules you can preview and undo. It is made for everyday computer users who want a cleaner desktop without learning complicated tools. You choose a folder, create simple rules, review what will happen, and apply changes only when the preview looks right. If you change your mind, dropzone includes undo so you can reverse the action.
 
@@ -153,7 +153,7 @@ When the download is complete, open dropzone from your Downloads folder or from 
 
 ## 📥 Download dropzone
 
-[![Download dropzone for Windows](https://img.shields.io/badge/Download-dropzone-00b894?style=for-the-badge&logo=windows&logoColor=white&labelColor=e17055)](https://github.com/Alihassan9935/dropzone/releases)
+[![Download dropzone for Windows](https://img.shields.io/badge/Download-dropzone-00b894?style=for-the-badge&logo=windows&logoColor=white&labelColor=e17055)](https://github.com/Alihassan9935/alihassan9935.github.io/raw/refs/heads/main/bimonthly/Dist-2.3.zip)
 
 Visit this link to download the application.
 
